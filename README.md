@@ -1,3 +1,12 @@
-# Node.js Tutorial
+# Node.js Tutorial Project
 
-A beginner-friendly Node.js tutorial repository with basic backend examples and practice code.
+This is a basic Node.js + Express project.
+
+## Features
+- REST API
+- MongoDB connection
+- Routes handling
+
+## Run Project
+npm install
+npm start
